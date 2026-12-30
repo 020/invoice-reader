@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.env
+
+# results
+Invoice Results*.xlsx
+~$*
+
+# never commit real invoices: only the made-up samples are tracked
+invoices_in/*
+!invoices_in/invoice_0[1-69].pdf
+!invoices_in/photo_invoice_07.jpg
+!invoices_in/word_invoice_08.docx

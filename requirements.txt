@@ -1,0 +1,7 @@
+pdfplumber
+openpyxl
+Pillow
+pytesseract
+python-docx
+reportlab
+pywin32; sys_platform == "win32"
